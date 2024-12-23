@@ -72,6 +72,8 @@ def safe_call(func, to_json=True):
     except Exception as e:
         import traceback
 
+import utils.transport
+import utils.session
         if not isinstance(e, ValueError):
             traceback.print_exc()
         exc_type, exc_value, exc_traceback = sys.exc_info()

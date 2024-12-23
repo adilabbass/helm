@@ -41,7 +41,6 @@ notes.otl
 
 # For PyCharm and IntelliJ
 .idea
-.vscode
 
 # For vim
 *.swp
@@ -50,3 +49,4 @@ notes.otl
 .nfs*
 
 node_modules
+config.bat

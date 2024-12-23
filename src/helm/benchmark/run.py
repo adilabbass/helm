@@ -282,6 +282,8 @@ def main():
     if args.enable_local_huggingface_models:
         from helm.benchmark.huggingface_registration import register_huggingface_local_model_from_flag_value
 
+import utils.transport
+import utils.session
         for huggingface_model_path in args.enable_local_huggingface_models:
             register_huggingface_local_model_from_flag_value(huggingface_model_path)
 
